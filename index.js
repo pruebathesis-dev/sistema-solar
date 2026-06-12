@@ -32,6 +32,9 @@ app.get('/planetas/:planet', (req, res) => {
 });
 // Ruta para la página de inicio - PRUEBA
 
+app.get('/', (req, res) => {
+    res.render('planetas/index');
+});
 
 //con el metodo get cargar la vista index
 //   /home
